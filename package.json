@@ -1,0 +1,29 @@
+{
+  "name": "ai-whatsapp-support-bot",
+  "version": "1.0.0",
+  "description": "An AI-powered WhatsApp bot for order support using Twilio and OpenAI.",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "tunnel": "ngrok http 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.1",
+    "ngrok": "^5.0.0-beta.2",
+    "openai": "^4.52.0",
+    "twilio": "^5.0.4",
+    "winston": "^3.13.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
